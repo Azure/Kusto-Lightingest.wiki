@@ -1,4 +1,5 @@
 #see build-nuget.cmd for reference
+
 SET KUSTOROOT=C:\Users\ohbitton\source\repos\Azure-Kusto-Service
 cd %KUSTOROOT%\Src\Client\Kusto.Packages
 dotnet restore Kusto.Packages.sln /p:Configuration=Release /p:Platform="Any CPU"
