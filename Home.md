@@ -1,5 +1,6 @@
 Release using pipeline over master, make sure its included with new versions PR.
 Bump versions in:
+
 Src\Tools\LightIngestTool\Microsoft.Azure.Kusto.LightIngest.nuspec
 
 Src\Client\Kusto.Packages\LightIngest\LightIngest.csproj
