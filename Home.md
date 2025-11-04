@@ -1,12 +1,19 @@
-Release using pipeline over master, make sure its included with new versions PR.
-Bump versions in:
+# Release using pipeline over master
 
-Src\Tools\LightIngestTool\Microsoft.Azure.Kusto.LightIngest.nuspec
+1. Create a new PR, and bump version in the below files:
 
-Src\Client\Kusto.Packages\LightIngest\LightIngest.csproj
+> * Src\Tools\LightIngestTool\Microsoft.Azure.Kusto.LightIngest.nuspec
+> * Src\Client\Kusto.Packages\LightIngest\LightIngest.csproj
+> * Src\Tools\LightIngest\Properties\AssemblyInfo.cs
 
-Src\Tools\LightIngest\Properties\AssemblyInfo.cs
+2. In `Microsoft.Azure.Kusto.LightIngest.nuspec`, update the release notes for the current version
+3. Complete the PR
+4. Wait for the version-bump this PR gets to _master_ branch 
+5. Wait for the code to reach this repo
+6. Navigate to [Azure-Kusto-Service-Official-KustoTools-OB](https://msazure.visualstudio.com/One/_build?definitionId=280323)
+7. Click on _Run pipeline_,and make sure to release both _nuget_ and _standalone_ app with same new version. 
 
-Before release wait for the code to reach this repo, make sure to release both nuget and standalone app with same new version.
+> Note!
+> You'd want to include Kusto Tools in the release as well.
 
 How to build for debug: https://github.com/Azure/Kusto-Lightingest/wiki/Create-standalone-application-locally
