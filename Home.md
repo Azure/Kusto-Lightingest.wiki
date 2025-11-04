@@ -16,4 +16,8 @@
 > Note!
 > You'd want to include Kusto Tools in the release as well.
 
-How to build for debug: https://github.com/Azure/Kusto-Lightingest/wiki/Create-standalone-application-locally
+***
+
+# How to build for debug
+
+https://github.com/Azure/Kusto-Lightingest/wiki/Create-standalone-application-locally
