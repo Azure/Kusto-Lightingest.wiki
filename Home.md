@@ -11,7 +11,10 @@
 4. Wait for the version-bump PR gets to _master_ branch
 5. Wait for the code to reach this repo
 6. Navigate to [Azure-Kusto-Service-Official-KustoTools-OB](https://msazure.visualstudio.com/One/_build?definitionId=280323)
-7. Click on _Run pipeline_,and make sure to release both _nuget_ and _standalone_ app with same new version. 
+7. Click on _Run pipeline_
+8. Select both _LightIngest_Nuget_ and _LightIngest_Github_Release_
+9. You can optionally release the tools SDK ask welk by selecting _KustoTools_Nuget_
+10. Click _Next_, then click _Run_
 
 > Note!
 > Consider if want to include Kusto Tools in the release as well.
